@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Beauty by Samiksha Monogram">
+  <defs>
+    <linearGradient id="wineGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7A133B"/>
+      <stop offset="100%" stop-color="#4A0721"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C787"/>
+      <stop offset="50%" stop-color="#C89E52"/>
+      <stop offset="100%" stop-color="#A67C37"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#wineGrad)" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="48" stroke="url(#goldGrad)" stroke-width="0.9" stroke-dasharray="2 3" opacity="0.75"/>
+  <!-- Minimalist crown -->
+  <path d="M46 31L51 39L60 28L69 39L74 31L71 42H49L46 31Z" fill="url(#goldGrad)"/>
+  <!-- Elegant serif S -->
+  <text x="60" y="79" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="600" fill="url(#goldGrad)" letter-spacing="-1">S</text>
+  <!-- Small dot ornament -->
+  <circle cx="60" cy="91" r="2.2" fill="url(#goldGrad)"/>
+</svg>

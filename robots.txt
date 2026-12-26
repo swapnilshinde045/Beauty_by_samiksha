@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /guides/
+
+# Crawl-friendly sitemap pointer
+Sitemap: https://beautybysamiksha.in/sitemap.xml
