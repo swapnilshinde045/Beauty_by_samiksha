@@ -1,14 +1,14 @@
-/* =====================================================================
+﻿/* =====================================================================
    BEAUTY BY SAMIKSHA — EDITORIAL × SURREAL × VICTORIAN × MINIMALIST JS
    - Exact Instagram: @beauty_by_samiksha__
    - Apothecary Service Ledger renderer (13 exact poster services)
    - Live EN / मराठी bilingual switcher
    - Surreal brass cursor halo & smooth scroll reveal
-   - Pre-filled WhatsApp booking (+91 9325769158)
+   - Pre-filled WhatsApp booking (+91 9325769758)
    ===================================================================== */
 
 (() => {
-  const WHATSAPP_NUMBER = "919325769158";
+  const WHATSAPP_NUMBER = "919325769758";
 
   const SERVICES = [
     { id: "threading", num: "01", cat: "skin", name: { en: "Threading", mr: "थ्रेडिंग" }, desc: { en: "Precision eyebrow shaping and gentle facial threading tailored to highlight natural symmetry.", mr: "चेहऱ्याच्या नैसर्गिक सौंदर्याला शोभेल असे अचूक व सौम्य आयब्रो थ्रेडिंग." }, duration: "15 min" },
@@ -96,7 +96,7 @@
       galInstaBtn: "Follow @beauty_by_samiksha__ →",
       bookEyebrow: "Chapter VI · Booking",
       bookTitle: "Book Your Appointment Today",
-      bookSub: "Compose your preferred date and rituals to dispatch a direct WhatsApp message to +91 93257 69158.",
+      bookSub: "Compose your preferred date and rituals to dispatch a direct WhatsApp message to +91 93257 69758.",
       lblName: "Your Name *",
       lblPhone: "Phone Number *",
       lblDate: "Preferred Date",
@@ -105,7 +105,7 @@
       noServiceSelected: "No services selected yet — pick from the ledger above or write a note below.",
       lblNotes: "Special Notes / Bridal Date",
       btnSendWa: "Send via WhatsApp →",
-      btnCallDirect: "Call 9325769158",
+      btnCallDirect: "Call 9325769758",
       qrTitle: "Scan for WhatsApp",
       qrSub: "Scan to begin a direct conversation with our Bajajnagar studio.",
       qrBtn: "Open WhatsApp",
@@ -123,7 +123,7 @@
       faq1Q: "Where is Beauty by Samiksha Parlour located?",
       faq1A: "Disha Vrundhavan society near Bhondave Patil PB School, Bajajnagar (Waluj MIDC), Chhatrapati Sambhajinagar, Maharashtra 431136.",
       faq2Q: "How do I reserve Bridal or 3D / HD Makeup?",
-      faq2A: "Select Bridal Makeup or 3D / HD Makeup in the Service Ledger and send your date via WhatsApp, or call +91 93257 69158 directly.",
+      faq2A: "Select Bridal Makeup or 3D / HD Makeup in the Service Ledger and send your date via WhatsApp, or call +91 93257 69758 directly.",
       faq3Q: "Which hair, skin, and bridal services are offered?",
       faq3A: "Threading, Waxing, Facial, Manicure / Pedicure, Hair Spa / Body Spa, Hair Cut, Permanent Hair Straightening, Hair Highlights, Bridal Makeup, 3D / HD Makeup, Hair Styling, Nail Art, and Mehndi.",
       footerAbout: "A calm, trusted ladies beauty and bridal atelier in Bajajnagar, Chhatrapati Sambhajinagar — dedicated to glowing skin, healthy hair, and confident grace.",
@@ -204,7 +204,7 @@
       galInstaBtn: "@beauty_by_samiksha__ ला फॉलो करा →",
       bookEyebrow: "अध्याय VI · बुकिंग",
       bookTitle: "सेवांसाठी आजच बुकिंग करा !",
-      bookSub: "तुमचे नाव, तारीख आणि आवडत्या सेवा निवडून थेट WhatsApp (9325769158) वर बुकिंग संदेश पाठवा.",
+      bookSub: "तुमचे नाव, तारीख आणि आवडत्या सेवा निवडून थेट WhatsApp (9325769758) वर बुकिंग संदेश पाठवा.",
       lblName: "तुमचे नाव *",
       lblPhone: "मोबाईल क्रमांक *",
       lblDate: "पसंतीची तारीख",
@@ -213,7 +213,7 @@
       noServiceSelected: "अजून कोणतीही सेवा निवडलेली नाही — वरील यादीतून सेवा निवडा.",
       lblNotes: "विशेष माहिती / लग्नसोहळ्याची तारीख",
       btnSendWa: "WhatsApp वर बुकिंग पाठवा →",
-      btnCallDirect: "कॉल करा 9325769158",
+      btnCallDirect: "कॉल करा 9325769758",
       qrTitle: "Scan for WhatsApp",
       qrSub: "थेट WhatsApp चॅट सुरू करण्यासाठी हा QR कोड स्कॅन करा.",
       qrBtn: "थेट WhatsApp उघडा",
@@ -231,7 +231,7 @@
       faq1Q: "ब्युटी बाय समीक्षा पार्लर कुठे आहे?",
       faq1A: "दिशा वृंदावन सोसायटी, भोंडवे पाटील पीबी स्कूलजवळ, बजाजनगर (वाळूज एमआयडीसी), छत्रपती संभाजीनगर, महाराष्ट्र ४३११३६.",
       faq2Q: "ब्रायडल मेकअप किंवा 3D / HD मेकअप बुकिंग कसे करावे?",
-      faq2A: "सेवा सूचीतून ब्रायडल मेकअप निवडा आणि WhatsApp फॉर्मद्वारे तारीख पाठवा किंवा 9325769158 वर कॉल करा.",
+      faq2A: "सेवा सूचीतून ब्रायडल मेकअप निवडा आणि WhatsApp फॉर्मद्वारे तारीख पाठवा किंवा 9325769758 वर कॉल करा.",
       faq3Q: "तुम्ही कोणत्या सेवा देता?",
       faq3A: "थ्रेडिंग, वॅक्सिंग, फेशियल, मॅनिक्युअर/पेडिक्युअर, हेअर स्पा/बॉडी स्पा, हेअर कट, पर्मनंट हेअर स्ट्रेटनिंग, हेअर हायलाईट्स, ब्रायडल मेकअप, 3D/HD मेकअप, हेअर स्टायलिंग, नेल आर्ट आणि मेहंदी.",
       footerAbout: "बजाजनगर, छत्रपती संभाजीनगर येथील विश्वासार्ह आणि शांत ब्युटी व ब्रायडल पार्लर.",
